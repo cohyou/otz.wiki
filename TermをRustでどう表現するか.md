@@ -30,4 +30,6 @@ FuncIdは、theory内、またはSchema内。ひとつのカテゴリ内で一�
 
 ちなみに、context内で使える型は、カテゴリ内から選んでくる。
 
-次に気になるのは、型をどう表現するか。ここではNodeにしておこう。Sort/Typeは別の意味を持たせてしまっているのでややこしい。まあ、Sortが一番近いが。
+次に気になるのは、型をどう表現するか。
+
+Category全体がSort、ObjectがType、EdgeがOperation。略してOperかな。不自然かな。
