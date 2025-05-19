@@ -68,8 +68,25 @@ Operationはdomとcodを持っている。両方ともType。
 
 ```Rust
 type TypeId = usize;
-struct Type {
-    id: TypeId,
-    
+type OperId = usize;
+// 案1
+enum Type {
+    Single(TypeId),
+    Multi(OperId, List<Link<Type>>)
+}
+// 案2
+enum Type {
+    Prim(TypeId),
+    Enti(TypeId),
+    Multi(OperId, List<Link<Type>>),
+}
+// 案3
+enum Type {
+    Prim(TypeId),
+    Enti(TypeId),
+    Double(OperId, TypeId, TypeId),
+    Triple(OperId, TypeId, TypeId, TypeId),
 }
 ```
+うーん、でもなんだか微妙。入れ子になることがあるのか？今のところ、候補は積しかない。
+汎用化しすぎている気がする。というわけで案3を作ってみる。
