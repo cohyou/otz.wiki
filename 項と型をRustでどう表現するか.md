@@ -61,3 +61,15 @@ Operationはdomとcodを持っている。両方ともType。
 あくまでも、Termと同じノリにしておかないと、自由に作れない。そうかあ。
 
 結局Termやん感もあるが、合わせるのがよい。ひとまずは、それでいこう。
+しかし、考えるべき観点がいくつかあるように思える。
+
+- PrimitiveとEntityの違いをどこに入れ込むのか。
+- 型のcontextみたいものは気にしなくていい？いいような気はするが。
+
+```Rust
+type TypeId = usize;
+struct Type {
+    id: TypeId,
+    
+}
+```
