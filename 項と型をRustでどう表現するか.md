@@ -84,7 +84,7 @@ enum Type {
 enum Type {
     Prim(TypeId),
     Enti(TypeId),
-    Double(OperId, TypeId, TypeId),
+    Binary(OperId, TypeId, TypeId),
     Triple(OperId, TypeId, TypeId, TypeId),
 }
 ```
