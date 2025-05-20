@@ -94,7 +94,7 @@ enum Type {
 // 案4
 enum Type {
     Unary(TypeId),
-    Binary(TypeId, Link<Type>, Link<Type>),
+    Binary(OperId, Link<Type>, Link<Type>),
 }
 ```
 というわけで上記かな？
