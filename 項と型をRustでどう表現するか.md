@@ -129,7 +129,9 @@ struct Ctxt(List<Type>);
 これでいいか。
 
 ```Rust
+type OpeId = usize;
 struct Ope {
+    id: OpeId,
     dom: Link<Type>,
     cod: Link<Type>,
 }
@@ -140,7 +142,7 @@ struct Ope {
 
 ```Rust
 type VarId = usize;
-type OperId = usize;
+type OpeId = usize;
 type Link = Rc;
 enum TermInner {
     Var(VarId),
