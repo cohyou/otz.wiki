@@ -123,16 +123,31 @@ struct Ctxt(List<Type>);
 ```
 
 型とコンテキストを決めたら、次は関数。これをなんと呼ぶか。
-あくまでスキーマ上はfunction symbolと呼んでいるが、長い。やはりoperationでOperかな。
-もちろんこれも型の一種ではあるのだが。どうしようかな。
+あくまでスキーマ上はfunction symbolと呼んでいるが、長い。やはりoperationでOpeかな。
+ここで言っているのは射のことなので、なんらか必要。
 
-そこから項が作れる。
+これでいいか。
+
+```Rust
+struct Ope {
+    dom: Link<Type>,
+    cod: Link<Type>,
+}
 ```
+
+そこから項が作れる。Varはポインタにはしない。
+変数の型が知りたい場合は、リストを取る。
+
+```Rust
 type VarId = usize;
-type FuncId = usize;
+type OperId = usize;
 type Link = Rc;
-pub enum Term {
+enum TermInner {
     Var(VarId),
-    Fun(FuncId, Vec<Link<Term>>),
+    Fun(OpeId, Vec<Link<TermInner>>),
+}
+struct Term {
+    context: Ctxt,
+    inner: TermInner,
 }
 ```
