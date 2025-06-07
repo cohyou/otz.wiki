@@ -8,7 +8,7 @@ N分木。
 Termと同様、型(Sort)も同じかも。そんなに汎用的にしても、効率が悪いか。うーん。
 どうせならcons復活させる？いや、無駄に複雑にするだけだな。
 
-あと、変数はde brujin indexにするのでusizeだが、関数名はどうするのか。
+あと、変数はde bruijn indexにするのでusizeだが、関数名はどうするのか。
 Stringはなるべく持ちたくないが、そうするとデバッグしづらく、また、名前はASTといかTermの中でなければどこにあるというのか。それを決める必要がある。
 これも結局、元となるschemaにちゃんと依存しているので、そこはちゃんとする必要がある。難しい。
 
@@ -16,7 +16,7 @@ Stringはなるべく持ちたくないが、そうするとデバッグしづ�
 他は軒並み、演算の種類が決まってしまっていて、参考にならない。
 
 ```Rust
-type VariId = usize;
+type VarId = usize;
 type FuncId = usize;
 type Link = Rc;
 
@@ -108,3 +108,31 @@ VecでStringを持てばいい。ただし、その所有権が誰にあるか�
 気にしてるのは、各種処理は名前を、無視してやりたいんですよ。
 だから、人間が表示名として、覚えておく、それだけ。どうすりゃいいんだ？
 マクロで組む？うーん。
+
+型は決めた。
+名前はdebug時にその都度、環境を指定することにする。
+
+というわけで、次はcontext。
+単純には、`HashMap<Var, Type>`だが、Varを何にするか、だ。
+de brujin indexにしたいので、実態はusize。名前は型と同様、外付け。
+まあ、usizeであればぶっちゃけList<Type>でいいけど。
+いったんシンプルにいきますか。
+
+```Rust
+struct Ctxt(List<Type>);
+```
+
+型とコンテキストを決めたら、次は関数。これをなんと呼ぶか。
+あくまでスキーマ上はfunction symbolと呼んでいるが、長い。やはりoperationでOperかな。
+もちろんこれも型の一種ではあるのだが。どうしようかな。
+
+そこから項が作れる。
+```
+type VarId = usize;
+type FuncId = usize;
+type Link = Rc;
+pub enum Term {
+    Var(VarId),
+    Fun(FuncId, Vec<Link<Term>>),
+}
+```
