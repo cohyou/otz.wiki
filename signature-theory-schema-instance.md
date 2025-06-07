@@ -27,3 +27,10 @@ struct Term {
     inner: TermInner,
 }
 ```
+
+```
+struct Signature {
+    types: List<Type>.
+    opes: List<Ope>,
+}
+```
