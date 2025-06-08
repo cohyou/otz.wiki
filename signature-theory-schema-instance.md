@@ -39,9 +39,9 @@ struct Equation {
 }
 
 struct Theory {
-    types: List<Type>,
-    opes: List<Ope>,
-    eqs: List<Equation>,
+    types: Vec<Type>,
+    opes: Vec<Ope>,
+    eqs: Vec<Equation>,
 }
 ```
 
