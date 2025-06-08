@@ -15,13 +15,6 @@ Enty(1) -> Prim(1)の順番があって、そこに両方を足したType0(1)が
 ### Saturation
 Knuth-Bendixを組み込む必要がある。もう一回作り直しかなあ、場合によっては。
 
-### 代入
-substitutionも、作った方がいいのか。というか、これはつまり、環境(environment)ですね。
-でも、まあ、一つの変数にひとつ項を対応させるだけ。
-というか、「代入」というstructは必要ですね。
-とは言いつつ、「代入」は、二つの**context**の間に成立するものなので、
-(context1, context2, 環境)というタプルになりそうですね。
-
 ### query
 for, where, keys, return...
 
