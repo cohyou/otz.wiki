@@ -12,32 +12,11 @@ theoryは、Prim(プリミティブが入ったもの。)とEnty（エンティ�
 Enty(1) -> Prim(1)の順番があって、そこに両方を足したType0(1)があるのか。
 スキーマの足し算と掛け算。
 
-### 用語
-用語：Nodeは、圏のobjectをさす。型のこと。射のこともなにか、適切な呼び方がほしい。Edgeにしよう。
-
-### Theory => Signature/Term/Equation
-まあ、signatureまではいける。nodeとedgeがある。そして、複数引数を許す。
-これも作れる。次に、等式を作りたいので、termが必要になる。
-そして、termにはcontextが必要になる。
-context = HashMap(Variable -> Node)
-Variableはなんだ？どこから出てくる？Nodeがあれば、そこに変数Variableを産める。
-名前で扱いたいが、本当は、de brujin indexにしたい。
-つまり、HashMap(Variable -> Node)じゃなくて、List[Node]のほうがいいね。
-
 #### TermをRustでどう表現するか
 termはどうなる？contextの変数と、edgeから再帰的に作成可能なもの。
 なんか、わけてたね、Programming Rustでは。
 今回は2分木ではなく、N分木なので、リストにしたいけど、定数の場合など、空っぽの場合に空リストを作るのは無駄。
 でも、空を特別扱いすると碌なことにならないイメージ。
-
-### Schema
-Schemaは(Entities -> TheoryへのProfunctor)でよい。
-ここらへんはalgebraic databasesにありますから。
-attributeが必要ですね。
-そして、必要な等式も追加。
-
-### Instance
-各Entityごとに、contextを設定する。いや、contextと、等式だ。
 
 ### Saturation
 Knuth-Bendixを組み込む必要がある。もう一回作り直しかなあ、場合によっては。
