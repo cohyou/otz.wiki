@@ -28,9 +28,19 @@ struct Term {
 }
 ```
 
-```
+次が等式。こうなるとTermInnerこそがTermな気がするが。
+そしてシグネチャ。
+
+```Rust
+struct Equation {
+    context: Ctxt,
+    left: TermInner,
+    right: TermInner,
+}
+
 struct Signature {
     types: List<Type>.
     opes: List<Ope>,
+    eqs: List<Equation>,
 }
 ```
