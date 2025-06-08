@@ -54,10 +54,12 @@ struct Schema {
     entities: Vec<Type>,
     fkeys: Vec<Ope>,
     attrs: Vec<Ope>,
+    constraints: Vec<Equation>,
 }
 
 struct Instance {
     schema: Schema,
     elems: Ctxt,
+    eqs: Vec<Equation>,
 }
 ```
