@@ -38,9 +38,26 @@ struct Equation {
     right: TermInner,
 }
 
-struct Signature {
+struct Theory {
     types: List<Type>,
     opes: List<Ope>,
     eqs: List<Equation>,
+}
+```
+
+では、schema/instanceはどうなる？
+schemaは、theoryを拡張したものだが、今度はentityとattributeを区別する必要がある。
+
+```Rust
+struct Schema {
+    theory: Theory,
+    entities: List<Type>,
+    fkeys: List<Ope>,
+    attrs: List<Ope>,
+}
+
+struct Instance {
+    schema: Schema,
+    elems: Ctxt,
 }
 ```
