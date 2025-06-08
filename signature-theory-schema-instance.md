@@ -51,9 +51,9 @@ schemaは、theoryを拡張したものだが、今度はentityとattributeを�
 ```Rust
 struct Schema {
     theory: Theory,
-    entities: List<Type>,
-    fkeys: List<Ope>,
-    attrs: List<Ope>,
+    entities: Vec<Type>,
+    fkeys: Vec<Ope>,
+    attrs: Vec<Ope>,
 }
 
 struct Instance {
