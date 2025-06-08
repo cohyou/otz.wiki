@@ -39,7 +39,7 @@ struct Equation {
 }
 
 struct Signature {
-    types: List<Type>.
+    types: List<Type>,
     opes: List<Ope>,
     eqs: List<Equation>,
 }
