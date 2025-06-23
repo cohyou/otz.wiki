@@ -45,11 +45,22 @@ pureとbindを決めればいい？確かにそうなんだが。
 型も項っぽくなりますね。しかたないですが。
 
 ```Rust
-// 案4
+// 案5
 enum Type {
     // Unary(TypeId),
     Atom(TypeId),
     Unary(OperId, Link<Type>),
     Binary(OperId, Link<Type>, Link<Type>),
+}
+```
+
+いやー、ここまでくると項に合わせた方がいい気もしてきた。
+```Rust
+// 案5
+enum Type {
+    // Unary(TypeId),
+    // Binary(OperId, Link<Type>, Link<Type>),
+    Atom(TypeId),
+    Mole(OperId, Vec<Link<Type>>),
 }
 ```
