@@ -88,16 +88,3 @@ struct Ope {
     cod: Link<Type>,
 }
 ```
-
-関手はまだ考えていないが、Enumのほうがいいのかも、と思い始めてきた。
-
-```Rust
-enum Functor {
-    Monad(MonadId),
-    // SIGMA
-    // PI
-    // DELTA
-    // PUSHOUT
-    // PULLBACK?
-}
-```
