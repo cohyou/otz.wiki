@@ -15,19 +15,6 @@ Enty(1) -> Prim(1)の順番があって、そこに両方を足したType0(1)が
 ### Saturation
 Knuth-Bendixを組み込む必要がある。もう一回作り直しかなあ、場合によっては。
 
-### query
-for, where, keys, return...
-
-### eval & coeval
-これも実装が必要
-
-### generate
-これも結局スキーママッピング。でも、forall -> existsの構文にはめる必要はある。
-引き戻すことによって新しい型を定義できる。
-
-### pushout
-結局、7年経っても、pushoutには辿り着いていない。作りたい。
-
 ### 像をどのように表現するのか
 像は、関数f:A->B
 だとしたら、以下で書ける。
