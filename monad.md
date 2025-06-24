@@ -64,3 +64,40 @@ enum Type {
     Mole(OperId, Vec<Link<Type>>),
 }
 ```
+
+そして追加で、Opeもモナドを考慮した内容に変更する。
+圏論的には、スキーマは圏ではなく（正確にはSchとCatの圏同値）、
+ここではインデックス圏からの関手とみなすイメージになる。
+
+```Rust
+type OpeId = usize;
+struct Ope {
+    id: OpeId,
+    dom: Link<Type>,
+    cod: Link<Type>,
+}
+```
+
+単純にはモナドIDを追加する。さらに、関手としてのモナドは上記の項として表せる。
+```Rust
+type MonadId = usize;
+struct Ope {
+    id: OpeId,
+    monad: MonadId,
+    dom: Link<Type>,
+    cod: Link<Type>,
+}
+```
+
+関手はまだ考えていないが、Enumのほうがいいのかも、と思い始めてきた。
+
+```Rust
+enum Functor {
+    Monad(MonadId),
+    // SIGMA
+    // PI
+    // DELTA
+    // PUSHOUT
+    // PULLBACK?
+}
+```
