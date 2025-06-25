@@ -9,9 +9,14 @@ https://docs.rs/combine/latest/combine/
 コンビネーター
 - combine::many1
 - combine::sep_by
+- combine::between
+- combine::choice
 - (method)or
 - (method)with
 - (method)skip
+- (method)silent
+
+再利用したいときは`parser!`マクロ
 
 文字列
 combine::stream::position::Stream::new("|")
