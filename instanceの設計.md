@@ -96,3 +96,22 @@ Dept:
     name: IT
     sec: e5
 ```
+
+そもそもが表にした表がいいですね…
+```
+Emp
+id last wrk mgr sal
+e1 Gauss d3 e1 250
+e2 Noether d2 e4 200
+e3 Einstein d1 e3 300
+e4 Turing d2 e4 400
+e5 Newton d3 e1 100
+e6 Euclid d2 e7 150 
+e7 Hypatia d2 e7 x
+
+Dept
+id name sec
+d1 HR e3
+d2 Admin e6
+d3 IT e5
+```
