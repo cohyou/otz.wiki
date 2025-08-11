@@ -5,3 +5,6 @@
 - [出現位置](https://github.com/cohyou/otz/wiki/出現位置)
 - [代入・文脈・可簡約項](https://github.com/cohyou/otz/wiki/代入・文脈・可簡約項)
 - [代入](https://github.com/cohyou/otz/wiki/代入)
+
+## これから
+- saturation
