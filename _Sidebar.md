@@ -1,3 +1,5 @@
+## 推論部分に関連する記事
+
 - https://github.com/cohyou/otz/wiki/等式証明の判定
 - https://github.com/cohyou/otz/wiki/完備化
 - https://github.com/cohyou/otz/wiki/出現位置
