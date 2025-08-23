@@ -6,6 +6,6 @@
 - [代入・文脈・可簡約項](https://github.com/cohyou/otz/wiki/代入・文脈・可簡約項)
 - [代入](https://github.com/cohyou/otz/wiki/代入)
 - [単一化代入](https://github.com/cohyou/otz/wiki/単一化代入)
-
+- [analyse](https://github.com/cohyou/otz/wiki/analyse)
 ## これから
 - saturation
