@@ -7,5 +7,6 @@
 - [代入](https://github.com/cohyou/otz/wiki/代入)
 - [単一化代入](https://github.com/cohyou/otz/wiki/単一化代入)
 - [analyse](https://github.com/cohyou/otz/wiki/analyse)
+- [再帰経路順序](https://github.com/cohyou/otz/wiki/再帰経路順序)
 ## これから
 - saturation
